@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vårt team - Nordic HjärtaVård</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <img src="image/logo.png" alt="Nordic HjärtaVård Logo" width="60" height="60">
+            <h1>Nordic HjärtaVård</h1>
+        </div>
+        <p>Din partner för hälsa och välbefinnande</p>
+    </header>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="about.html">Om oss</a></li>
+            <li><a href="job.html">Om jobbet</a></li>
+            <li><a href="team.html">Vårt team</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section>
+            <h2>Vårt team</h2>
+            <p>Möt vårt dedikerade team av hälso- och sjukvårdsprofessionaler som är passionerade om att ge bästa möjliga vård.</p>
+            
+            <div class="team-grid">
+                <div class="team-card" data-name="Anna" data-role="Sjuksköterska" data-desc="10 års erfarenhet inom akutsjukvård." data-img="image/anna.jpg">
+                    <img src="image/anna.jpg" alt="Anna">
+                    <h3>Anna</h3>
+                    <p>Sjuksköterska</p>
+                </div>
+                <div class="team-card" data-name="Johan" data-role="Undersköterska" data-desc="Specialiserad på äldreomsorg och rehabilitering." data-img="image/johan.jpg">
+                    <img src="image/johan.jpg" alt="Johan">
+                    <h3>Johan</h3>
+                    <p>Undersköterska</p>
+                </div>
+                <div class="team-card" data-name="Kamyla" data-role="Vårdbiträde" data-desc="Motiverad, serviceinriktad och studerar vård." data-img="image/kamyla.jpg">
+                    <img src="image/kamyla.jpg" alt="Kamyla">
+                    <h3>Kamyla</h3>
+                    <p>Vårdbiträde</p>
+                </div>
+                <div class="team-card" data-name="Sara" data-role="Sjuksköterska" data-desc="Erfaren inom barnsjukvård och neonatalvård." data-img="image/sara.jpg">
+                    <img src="image/sara.jpg" alt="Sara">
+                    <h3>Sara</h3>
+                    <p>Sjuksköterska</p>
+                </div>
+                <div class="team-card" data-name="Erik" data-role="Undersköterska" data-desc="Engagerad i palliativ vård och smärtlindring." data-img="image/erik.jpg">
+                    <img src="image/erik.jpg" alt="Erik">
+                    <h3>Erik</h3>
+                    <p>Undersköterska</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL (POPUP) för team-medlemmar -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h2 id="modalName"></h2>
+            <h3 id="modalRole"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2023 Nordic HjärtaVård. Alla rättigheter reserverade.</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="job.html">Om jobbet</a></li>
+                    <li><a href="team.html">Vårt team</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>

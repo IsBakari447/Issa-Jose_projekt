@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om jobbet - Nordic HjärtaVård</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="logo">
+            <img src="image/logo.png" alt="Nordic HjärtaVård Logo" width="60" height="60">
+            <h1>Nordic HjärtaVård</h1>
+        </div>
+        <p>Din partner för hälsa och välbefinnande</p>
+    </header>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="about.html">Om oss</a></li>
+            <li><a href="job.html">Om jobbet</a></li>
+            <li><a href="team.html">Vårt team</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section>
+            <h2>Om jobbet inom vården</h2>
+            
+            <h3>Vad vården söker</h3>
+            <p>Svensk vård och omsorg söker engagerade personer som vill bidra till trygghet, kvalitet och ett varmt bemötande. Arbetet handlar om att hjälpa människor i olika livssituationer – ibland i stressade eller känslomässigt svåra stunder.</p>
+            
+            <h3>Personlighetskvalifikationer</h3>
+            <ul style="margin-left: 20px;">
+                <li>Empati och omtanke</li>
+                <li>Ansvarskänsla och pålitlighet</li>
+                <li>Förmåga att arbeta lugnt även vid stress</li>
+                <li>God samarbetsförmåga</li>
+                <li>Flexibilitet och vilja att lära sig</li>
+                <li>Respektfullt och professionellt bemötande</li>
+            </ul>
+            
+            <h3>Krav för att arbeta inom vården</h3>
+            <h4>Grundläggande krav (alla roller)</h4>
+            <ul style="margin-left: 20px;">
+                <li>God svenska i tal och skrift</li>
+                <li>Förmåga att arbeta i team</li>
+                <li>Respektfullt bemötande</li>
+                <li>Punktlighet och ansvar</li>
+                <li>Följa hygienrutiner och säkerhetsföreskrifter</li>
+            </ul>
+            
+            <h4>Vårdbiträde</h4>
+            <p><strong>Krav:</strong> Ingen formell utbildning krävs – introduktion ges på arbetsplatsen.</p>
+            <p><strong>Meriterande:</strong> Erfarenhet från hemtjänst, äldreboende eller sjukhus.</p>
+            
+            <h4>Undersköterska</h4>
+            <p><strong>Krav:</strong> Utbildning inom vård och omsorg (gymnasiet eller Komvux).</p>
+            <p><strong>Meriterande:</strong> Erfarenhet från äldreomsorg, hemtjänst eller sjukhus.</p>
+            
+            <h4>Sjuksköterska</h4>
+            <p><strong>Krav:</strong> Legitimation från Socialstyrelsen och 3-årig högskoleutbildning.</p>
+            <p><strong>Meriterande:</strong> Specialistutbildning eller erfarenhet från sjukhus.</p>
+            
+            <h3>Lön inom vården</h3>
+            <p>Löner varierar beroende på erfarenhet, arbetsplats och arbetstider. Här är ungefärliga nivåer:</p>
+            <ul style="margin-left: 20px;">
+                <li><strong>Vårdbiträde:</strong> 24 000 – 29 000 kr/mån</li>
+                <li><strong>Undersköterska:</strong> 26 000 – 33 000 kr/mån</li>
+                <li><strong>Sjuksköterska:</strong> 32 000 – 45 000 kr/mån</li>
+                <li><strong>Specialistsjuksköterska:</strong> 38 000 – 55 000 kr/mån</li>
+            </ul>
+            <p>OB-tillägg för kvällar, helger och nätter kan ge 1 500 – 4 000 kr extra per månad.</p>
+        </section>
+
+        <form>
+            <h2>Intresseanmälan</h2>
+            
+            <label for="name">Namn</label>
+            <input type="text" id="name" name="name" required placeholder="Ditt namn">
+            
+            <label for="email">E-post</label>
+            <input type="email" id="email" name="email" required placeholder="din@mail.se">
+            
+            <label for="experience">Erfarenhet inom vård</label>
+            <select id="experience" name="experience" required style="width: 100%; padding: 12px 14px; margin-top: 6px; border: 1px solid var(--border-light); border-radius: 6px; background: var(--white); color: var(--text-dark); font-family: inherit; font-size: 1rem;">
+                <option value="">Välj...</option>
+                <option value="ingen">Ingen erfarenhet</option>
+                <option value="praktik">Praktik</option>
+                <option value="1-3">1–3 år</option>
+                <option value="3+">Mer än 3 år</option>
+            </select>
+            
+            <label for="message">Berätta kort om dig själv</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Skriv några rader om dig själv..."></textarea>
+            <button type="submit">Skicka intresseanmälan</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2023 Nordic HjärtaVård. Alla rättigheter reserverade.</p>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="index.html">Hem</a></li>
+                    <li><a href="about.html">Om oss</a></li>
+                    <li><a href="job.html">Om jobbet</a></li>
+                    <li><a href="team.html">Vårt team</a></li>
+                    <li><a href="contact.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
